@@ -1,44 +1,89 @@
-# 👋 Hi, I'm Muhammad Salim
+<!-- ===================== HEADER ===================== -->
 
-### Python Developer • AI/ML Developer • Backend Engineer
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Muhammad%20Salim&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Python%20Developer%20%7C%20AI%2FML%20%7C%20Backend%20Engineer&descAlignY=58&descSize=18" />
+</p>
 
-I build AI-powered applications, backend systems, and automation solutions using Python and modern web technologies.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&repeat=true&width=750&height=45&lines=Building+AI-powered+applications;Developing+backend+systems+with+Python;Exploring+Machine+Learning+%26+LLMs;Turning+ideas+into+working+software" alt="Typing SVG" />
+</p>
 
-Currently focused on Django, FastAPI, AI/ML, LLM applications, and intelligent automation.
+<p align="center">
+  <a href="https://github.com/saali05">
+    <img src="https://komarev.com/ghpvc/?username=saali05&label=Profile%20Views&color=2563eb&style=flat" />
+  </a>
+  <a href="https://github.com/saali05?tab=followers">
+    <img src="https://img.shields.io/github/followers/saali05?label=Followers&style=flat&color=2563eb" />
+  </a>
+</p>
 
 ---
 
-## 🧑‍💻 About Me
+## 👋 About Me
 
-- 🎓 MCA Student
-- 🐍 Python Developer
-- 🤖 Interested in AI, Machine Learning & LLM Applications
-- ⚙️ Backend development with Django & FastAPI
-- 🗄️ PostgreSQL & MongoDB
-- 🌐 React, Vite & Tailwind CSS
-- 🚀 Building practical AI and automation projects
+I'm **Muhammad Salim**, a Python developer focused on **backend engineering, AI/ML, and intelligent applications**.
+
+I enjoy building practical software that combines robust backend systems with modern AI technologies.
+
+* 🎓 MCA Graduate
+* 🐍 Python Developer
+* 🤖 AI/ML & LLM Enthusiast
+* ⚙️ Django & FastAPI Backend Development
+* 🗄️ PostgreSQL & MongoDB
+* 🌐 React & REST API Development
+* 💼 Python Intern at **Web And Craft (WAC)**
+* 🚀 Interested in AI automation and intelligent software systems
 
 ---
 
-## 🛠️ Tech Stack
+## 🧰 Tech Stack
 
 ### Languages
-Python • JavaScript • SQL
 
-### Backend
-Django • Django REST Framework • FastAPI
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,sql" />
+</p>
 
-### AI / ML
-Machine Learning • LLMs • RAG • LangChain • LangGraph
+### Backend & APIs
+
+<p>
+  <img src="https://skillicons.dev/icons?i=django,fastapi" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=for-the-badge&logo=django&logoColor=white" />
+</p>
+
+### AI / Machine Learning
+
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/LLM%20Applications-111827?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-111827?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" />
+</p>
 
 ### Frontend
-React • Vite • Tailwind CSS
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind" />
+</p>
 
 ### Databases
-PostgreSQL • MongoDB
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb" />
+</p>
 
 ### Tools
-Git • GitHub • Postman • VS Code
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker" />
+</p>
 
 ---
 
@@ -46,29 +91,53 @@ Git • GitHub • Postman • VS Code
 
 ### 🩺 MedAI
 
-AI-powered medical transcription and clinical documentation system.
+**AI-powered medical transcription and clinical documentation system.**
 
-**Tech:** Python • Django • PostgreSQL • Groq Whisper • NLP
+MedAI processes medical audio, generates transcriptions, performs NLP processing and helps structure clinical documentation.
 
-[View Project](https://github.com/saali05/MedAI)
+**Tech:** `Python` `Django` `PostgreSQL` `Groq Whisper` `NLP`
+
+<p>
+  <a href="https://github.com/saali05/MedAI">
+    <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
 ### 🤖 WAC AI Assistant
 
-Grounded enterprise AI assistant with website crawling and conversational AI capabilities.
+**Grounded enterprise AI assistant for conversational interaction with business knowledge.**
 
-**Tech:** Python • FastAPI • LLMs • RAG • LangChain • MongoDB
+The project explores website crawling, knowledge retrieval and LLM-powered conversational responses.
 
-[View Project](https://github.com/saali05/WAC-AI-Assistant-A-Grounded-Enterprise-AI-Assistant-with-Website-Crawling-Hybrid-RAG-Conversatio)
+**Tech:** `Python` `FastAPI` `MongoDB` `RAG` `LangChain` `LLMs`
+
+<p>
+  <a href="https://github.com/saali05/WAC-AI-Assistant-A-Grounded-Enterprise-AI-Assistant-with-Website-Crawling-Hybrid-RAG-Conversatio">
+    <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
 ### 🏥 Hospital Management System
 
-Full-stack healthcare management system with patient, doctor, appointment, billing, pharmacy and laboratory workflows.
+**Full-stack healthcare management platform designed around real-world hospital workflows.**
 
-**Tech:** Python • Django • Django REST Framework • PostgreSQL
+Includes modules for doctors, patients, appointments, billing, pharmacy, laboratory, prescriptions, reports and notifications.
+
+**Tech:** `Python` `Django` `Django REST Framework` `PostgreSQL`
+
+---
+
+### 💬 AI Chatbot
+
+**Full-stack conversational AI application with a modern React interface and FastAPI backend.**
+
+Designed around provider-based LLM integration and asynchronous backend communication.
+
+**Tech:** `FastAPI` `React` `Vite` `Tailwind CSS` `MongoDB` `LLM APIs`
 
 ---
 
@@ -76,52 +145,82 @@ Full-stack healthcare management system with patient, doctor, appointment, billi
 
 ### Python Intern — Web And Craft (WAC)
 
+**2026 — Present**
+
 Working on Python-based backend systems and enterprise applications.
 
-**Focus:**
+**Focus areas:**
 
-- Django development
-- REST APIs
-- Database integration
-- Authentication & authorization
-- Backend architecture
-- AI-powered applications
+* Django development
+* REST API development
+* Database integration
+* Authentication & authorization
+* Backend architecture
+* AI-powered applications
+* API testing and integration
 
 ---
 
-## 📚 Currently Learning
+## 🧠 Currently Learning
 
-- Machine Learning
-- LLM Applications
-- AI Agents
-- RAG Systems
-- LangChain & LangGraph
-- AI Automation
-- Backend Architecture
+```text
+AI / ML
+├── Machine Learning
+├── LLM Applications
+├── RAG Systems
+├── AI Agents
+├── LangChain
+├── LangGraph
+└── AI Automation
+
+Backend Engineering
+├── Django
+├── Django REST Framework
+├── FastAPI
+├── PostgreSQL
+├── MongoDB
+└── API Architecture
+```
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=saali05&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saali05&layout=compact&hide_border=true&theme=transparent" />
+</p>
+
+---
+
+## 🔥 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saali05&hide_border=true&theme=transparent" />
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/muhammadsalimmk/)
-- 📧 salimalsafa8@gmail.com
-- 🌐 Portfolio
-- 🐙 [GitHub](https://github.com/saali05)
+<p align="center">
+
+<a href="https://github.com/saali05">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</p>
 
 ---
 
-### 🚀 Building practical software with Python, AI & backend technologies.
-<!--
-**saali05/saali05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Building practical software with Python, AI & backend technologies.</b>
+</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <i>Always learning. Always building.</i> 🚀
+</p>
