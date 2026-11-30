@@ -31,7 +31,6 @@ I enjoy building practical software that combines robust backend systems with mo
 * ⚙️ Django & FastAPI Backend Development
 * 🗄️ PostgreSQL & MongoDB
 * 🌐 React & REST API Development
-* 💼 Python Intern at **Web And Craft (WAC)**
 * 🚀 Interested in AI automation and intelligent software systems
 
 ---
